@@ -1,0 +1,356 @@
+<<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Ayu Dirga • Personal Website</title>
+  <meta name="description" content="Personal website Ayu Dirga - Mahasiswa Komputerisasi Akuntansi">
+
+  <!-- Google Fonts: Baloo 2 (display, bulat & lucu) + Nunito (body, gampang dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Ikon panah, amplop, dll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ DEKORASI AWAN & BINTANG (background, tidak ada isi teks) ============ -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">✧</span>
+    <span class="sparkle s3">✦</span>
+    <span class="sparkle s4">✧</span>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">Ayuuu<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HOME / HERO ============ -->
+  <section id="home" class="section hero">
+    <div class="hero-text">
+      <p class="eyebrow">🌸 halo, selamat datang di ruang kecilku</p>
+      <h1 class="hero-title">
+        Hai, aku <span class="highlight">Ayu Dirga</span> <br>
+        <span class="typing" id="typingText"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-desc">
+        Mahasiswa Komputerisasi Akuntansi yang sedang belajar membuat web pribadi dengan  tampilan yang manis
+        dipandang. Website ini aku buat untuk tugas mata kuliah
+        <strong> Pemrograman Web 1</strong> — sekaligus jadi rumah kecil untuk
+        memperkenalkan diriku, karya, dan cara menghubungiku.
+      </p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">Lihat Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Hubungi Aku</a>
+      </div>
+    </div>
+
+   <div class="hero-visual" aria-hidden="true">
+  <div class="avatar-card">
+    <div class="avatar-circle">
+      <img src="foto 8.jpeg" alt="Foto Profil Gusti Ayu Dirga Yunita">
+    </div>
+  </div>
+</div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <p class="section-eyebrow">Tentang Aku</p>
+    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+
+    <div class="about-grid">
+      <div class="about-photo">
+    <div class="photo-frame">
+        <img src="foto 4.jpeg" alt="Foto Gusti Ayu Dirga Yunita">
+    </div>
+</div>
+
+      <div class="about-content">
+        <p>
+          Namaku <strong>Gusti Ayu Dirga Yunita</strong>, mahasiswa semester 2 jurusan
+          Komputerisasi Akuntansi. Di sini aku belajar menggabungkan dua hal yang aku suka: ilmu akuntansi dan teknologi komputer, supaya bisa mengelola data keuangan dengan lebih cerdas, cepat, dan rapi.
+        </p>
+        <p>
+         Di luar tugas kuliah, aku adalah tipe orang yang suka berkelana ke mana saja untuk menemukan tempat baru. Aku juga sangat suka berburu promo dan barang menarik-salah satu hal yang paling seru buat aku! 🍰.
+        </p>
+
+        <div class="about-info">
+          <div class="info-item">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <span class="info-label">Pendidikan</span>
+              <span class="info-value">D3 Komputerisasi Akuntansi</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span class="info-label">Domisili</span>
+              <span class="info-value">Sulawesi Tengah, Indonesia</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+              <span class="info-label">Hobi</span>
+              <span class="info-value">Healing & Shopping</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#" class="btn btn-primary">Download CV <i class="fa-solid fa-download"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section skills">
+    <p class="section-eyebrow">Kemampuan</p>
+    <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-top">
+          <span class="skill-icon"><i class="fa-solid fa-file-word"></i></span>
+          <span class="skill-name">Microsoft Word</span>
+          <span class="skill-percent">70%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-top">
+          <span class="skill-icon"><i class="fa-solid fa-file-excel"></i></span>
+          <span class="skill-name">Photoshop</span>
+          <span class="skill-percent">70%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-top">
+          <span class="skill-icon"><i class="fa-solid fa-file-powerpoint"></i></span>
+          <span class="skill-name">Microsoft PowerPoint</span>
+          <span class="skill-percent">60%</span>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio" class="section portfolio">
+    <p class="section-eyebrow">Karya</p>
+    <h2 class="section-title">My <span class="highlight">Portfolio</span></h2>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="word">Word</button>
+      <button class="filter-btn" data-filter="Photoshop">photoshop</button>
+      <button class="filter-btn" data-filter="ppt">PowerPoint</button>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-card" data-category="word">
+        <div class="portfolio-thumb">
+    <img src="wawancaraa.png" alt="Laporan Wawancara">
+</div>
+        <div class="portfolio-info">
+          <h3>Laporan Wawancara</h3>
+          <p>Laporan hasil wawancara yang dibuat menggunakan Microsoft Word.</p>
+          <div class="tags"><span>Microsoft Word</span><span>Laporan</span></div>
+          <a href="laporan wawancara.pdf"
+   target="_blank"
+   class="portfolio-link">
+   Lihat Dokumen
+   <i class="fa-solid fa-up-right-from-square"></i>
+</a>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="Photoshop">
+       <div class="portfolio-thumb">
+    <img src="desain.jpg" alt="Desain Packaging Minuman">
+</div>
+        <div class="portfolio-info">
+          <h3>Desain Packaging Minuman</h3>
+          <p>Proyek desain kemasan minuman menggunakan Adobe Photoshop dengan konsep modern, menarik, dan siap digunakan sebagai desain produk.</p>
+          <div class="tags"><span>Photoshop</span><span>Desain</span></div>
+          <a href="desain packaging.pdf"
+   target="_blank"
+   class="portfolio-link">
+   Lihat Dokumen
+   <i class="fa-solid fa-up-right-from-square"></i>
+</a>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="ppt">
+        <div class="portfolio-thumb">
+    <img src="presentasi.png" alt="Presentasi">
+</div>
+        <div class="portfolio-info">
+          <h3>Presentasi Bahasa Inggris</h3>
+          <p>Presentasi tugas yang dibuat menggunakan Microsoft PowerPoint.</p>
+          <div class="tags"><span>PowerPoint</span><span>Presentasi</span></div>
+          <a href="presentasi bhs inggris.pptx"
+   target="_blank"
+   class="portfolio-link">
+   Lihat Dokumen
+   <i class="fa-solid fa-up-right-from-square"></i>
+</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section id="gallery" class="section gallery">
+    <p class="section-eyebrow">Momen</p>
+    <h2 class="section-title">My <span class="highlight">Gallery</span></h2>
+    <p class="section-desc">Klik salah satu foto untuk melihat versi lebih besar.</p>
+
+    <div class="gallery-grid">
+
+    <div class="gallery-item">
+        <div class="gallery-box box-1">
+            <img src="foto 13.jpeg" alt="foto 13.jpeg">
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <div class="gallery-box box-2">
+            <img src="foto 3.jpeg" alt="Foto 3">
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <div class="gallery-box box-3">
+            <img src="foto 4.jpeg" alt="Foto 4">
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <div class="gallery-box box-4">
+            <img src="foto pura.jpeg" alt="Foto pura">
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <div class="gallery-box box-5">
+            <img src="foto 6.jpeg" alt="Foto 6">
+        </div>
+    </div>
+
+    <div class="gallery-item">
+        <div class="gallery-box box-6">
+            <img src="foto 7.jpeg" alt="Foto 7">
+        </div>
+    </div>
+
+</div>
+  </section>
+
+  <!-- Lightbox modal untuk gallery -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <p class="section-eyebrow">Hubungi Aku</p>
+    <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+    <p class="section-desc">Kalau mau tanya sesuatu hubungi aja jangan maluuu</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <span class="info-label">Email</span>
+            <span class="info-value">dirgaayudirga@gmail.com</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <span class="info-label">Telepon</span>
+            <span class="info-value">+62 85757824707</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-github"></i>
+          <div>
+            <span class="info-label">GitHub</span>
+            <span class="info-value">github.com/dirgaayudirga</span>
+          </div>
+        </div>
+
+        <div class="socials">
+          <a href="https://www.instagram.com/ayuww_ita?igsh=MWNsYmJxZHVtZXhlaw==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@ynita149?_r=1&_t=ZS-97ycIHQ6nUz" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/dirgaayudirga-create" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" placeholder="Nama kamu">
+          <span class="error-msg" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email@kamu.com">
+          <span class="error-msg" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini..."></textarea>
+          <span class="error-msg" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Kirim Pesan <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p class="form-success" id="formSuccess">Yeay! Pesanmu berhasil terkirim 💌</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>Dibuat dengan 💜 oleh Ayu Dirga — Tugas UAS Pemrograman Web 1</p>
+    <p class="footer-year">© <span id="year"></span> All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
